@@ -8,6 +8,8 @@
 
 前面幾卷：[創世記](https://goodlife-techmj.github.io/genesis/)、[出埃及記](https://goodlife-techmj.github.io/exodus/)、[利未記](https://goodlife-techmj.github.io/leviticus/)、[民數記](https://goodlife-techmj.github.io/numbers/)、[申命記](https://goodlife-techmj.github.io/deuteronomy/)
 
+下一卷：[士師記](https://goodlife-techmj.github.io/judges/)
+
 ## 操作
 
 - 手機：在畫面上拖曳
